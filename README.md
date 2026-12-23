@@ -12,9 +12,14 @@
 
 Un asesinato ocurrió el 15 de enero de 2018 en *SQL City* y hay que resolverlo con queries SQL, partiendo del informe de la escena del crimen. El juego original es de Joon Park y Cathy He ([mystery.knightlab.com](http://mystery.knightlab.com)).
 
-1. Resolved el caso en la web del juego, que tiene un intérprete SQL interactivo, y **apuntad cada query y su resultado**.
-2. Montad un notebook que ejecute **las mismas queries** sobre la base de datos local [`Parte_1_sql_murder_mistery/data/sql-murder-mystery.db`](./Parte_1_sql_murder_mistery/data/sql-murder-mystery.db) y llegue a la misma resolución.
-3. Subid el notebook al repositorio, dentro de `Parte_1_sql_murder_mistery//`.
+1. Resuelto el caso en la web, da como resultado:
+    - Asesino: (67318) - Jeremy Bowers
+    - Cerebro: (99716) - Miranda Priestly
+    
+2. Notebook [`Parte_1_sql_murder_mistery/investigacion.ipynb`](./Parte_1_sql_murder_mistery/investigacion.ipynb) 
+    - (PASO - I) === Solución WEB === (puntos 1..8): histórico de consultas utilizadas (y sus resultado) para llegar a la solución 
+    - (PASO - II) === Solución PYTHON === (puntos ): ejecuta las mismas queries que en la web sobre la base de datos local [`Parte_1_sql_murder_mistery/data/sql-murder-mystery.db`](./Parte_1_sql_murder_mistery/data/sql-murder-mystery.db) y llega a la misma resolución.
+3. Notebook subido al repositorio, dentro de `Parte_1_sql_murder_mistery//`.
 
 
 ### Parte II — Diseño e implementación de una base de datos
